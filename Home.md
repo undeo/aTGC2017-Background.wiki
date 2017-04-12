@@ -17,7 +17,7 @@ workspace is saved in   cards_{channel}_HPV_900_3500 (wwlvj_{channel}_HPV_worksp
 the workspace has to be copied to the Input folder in the directory of the signal estimation script
 
 new PDFs can be added in PDFs/HWWLVJRooPdfs.cxx, which has to be compiled in ROOT using (in this order)  
-    .L PdfsDiagonalizer.cc+  
-    .L Util.cxx+  
-    .L hyperg_2F1.c+  
-    .L HWWLVJRooPdfs.cxx+  
+    `.L PdfsDiagonalizer.cc+`  
+    `.L Util.cxx+`  
+    `.L hyperg_2F1.c+`  
+    `.L HWWLVJRooPdfs.cxx+`  
