@@ -13,7 +13,7 @@ run the script with
         --readtrees:    read the TTrees and save to RooDataHists (only needed once per channel)  
 
 plots are saved in      `plots_{channel}_HPV_900_3500`  
-the workspace is saved in   `cards_{channel}_HPV_900_3500` (wwlvj_{channel}_HPV_workspace.root)  
+the workspace is saved in   `cards_{channel}_HPV_900_3500`   
 the workspace has to be copied to the Input folder in the directory of the signal estimation script
 
 new PDFs can be added in PDFs/HWWLVJRooPdfs.cxx, which has to be compiled in ROOT using (in this order)  
