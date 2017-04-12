@@ -14,7 +14,7 @@ run the script with
 
 plots are saved in      `plots_{channel}_HPV_900_3500`  
 the workspace is saved in   `cards_{channel}_HPV_900_3500`   
-the workspace has to be copied to the Input folder in the directory of the signal estimation script
+the workspace has to be copied to the `Input` folder in the directory of the signal estimation script
 
 new PDFs can be added in PDFs/HWWLVJRooPdfs.cxx, which has to be compiled in ROOT using (in this order)  
     `.L PdfsDiagonalizer.cc+`  
