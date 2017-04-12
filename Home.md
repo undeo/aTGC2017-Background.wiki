@@ -12,7 +12,7 @@ run the script with
         -c:             channel (el or mu)  
         --readtrees:    read the TTrees and save to RooDataHists (only needed once per channel)  
 
-plots are saved in      "plots_{channel}_HPV_900_3500"  
+plots are saved in      `plots_{channel}_HPV_900_3500`  
 workspace is saved in   cards_{channel}_HPV_900_3500 (wwlvj_{channel}_HPV_workspace.root)  
 the workspace has to be copied to the Input folder in the directory of the signal estimation script
 
