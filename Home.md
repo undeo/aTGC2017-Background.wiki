@@ -8,7 +8,7 @@ clone the repository with
     git clone https://github.com/undeo/aTGC2017-Background.git  
 you first have to combine the originally created background trees using  
 `root -l Modify_tree.cc`  
-which has to be executed inside the folder containing the old trees, i.e. `samples_76X_12July2016_v3`. It creates one TTree per background component and channel.  
+which has to be executed inside the folder containing the old trees, i.e. `samples_76X_12July2016_v3`. It creates one TTree per background component and channel which are stored in `InputTrees/el` or InputTrees/mu`.  
 
 run the main script with  
     `python prepare_bkg_oneCat.py -b --channel el --readtrees`  
