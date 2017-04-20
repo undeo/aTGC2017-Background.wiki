@@ -1,6 +1,6 @@
 BACKGROUND ESTIMATION
 
-This script creates the Pdfs for the background contributions and extracts the alpha function for the W+jets background.
+This script creates the Pdfs for the background contributions and extracts the alpha function for the W+jets background. All input files are here: `/afs/cern.ch/work/c/crenner/public/InputRootFiles/Background`.  
 
 use CMSSW_5_3_32 (needs `ROOT 5.32/00`)
 
