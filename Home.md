@@ -2,7 +2,7 @@ BACKGROUND ESTIMATION
 
 This script creates the Pdfs for the background contributions and extracts the alpha function for the W+jets background.
 
-use CMSSW_5_3_32 (needs `ROOT 5.32`)
+use CMSSW_5_3_32 (needs `ROOT 5.32/00`)
 
 clone the repository with  
 `git clone https://github.com/undeo/aTGC2017-Background.git`  
